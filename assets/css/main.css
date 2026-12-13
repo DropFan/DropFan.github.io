@@ -1,16 +1,34 @@
 :root {
   color-scheme: light dark;
-  --bg: light-dark(#fafbf9, #151916);
-  --text: light-dark(#242b26, #e3e9e3);
-  --muted: light-dark(#606c63, #a1ada3);
-  --accent: light-dark(#346e50, #91c5a3);
-  --line: light-dark(#dce3db, #343e36);
-  --selection: light-dark(#dcebdf, #314d3b);
+  --bg: #fafbf9;
+  --text: #242b26;
+  --muted: #606c63;
+  --accent: #346e50;
+  --line: #dce3db;
+  --selection: #dcebdf;
   --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
   --serif: "Iowan Old Style", "Palatino Linotype", Georgia, "Songti SC", "Noto Serif CJK SC", SimSun, serif;
 }
 :root[data-theme="light"] { color-scheme: light; }
-:root[data-theme="dark"] { color-scheme: dark; }
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #151916;
+  --text: #e3e9e3;
+  --muted: #a1ada3;
+  --accent: #91c5a3;
+  --line: #343e36;
+  --selection: #314d3b;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #151916;
+    --text: #e3e9e3;
+    --muted: #a1ada3;
+    --accent: #91c5a3;
+    --line: #343e36;
+    --selection: #314d3b;
+  }
+}
 :root:lang(zh) { --serif: Georgia, "Songti SC", "Noto Serif CJK SC", SimSun, serif; }
 
 body {
