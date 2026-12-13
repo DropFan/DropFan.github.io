@@ -115,6 +115,7 @@ h1 { margin: 1.25rem 0; font-size: clamp(2.125rem, 6vw, 3rem); }
 .signature:lang(zh) { font-style: normal; }
 .links { gap: 1.25rem; }
 .hero .links { margin-top: 1rem; }
+#writing img { max-width: 100%; height: auto; }
 #explorations ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: .5rem 2rem; }
 ol { list-style: decimal-leading-zero; padding-left: 2.5rem; }
 ol li { margin-top: 1.5rem; padding-left: .5rem; }
