@@ -5,7 +5,7 @@
   const labels = root.lang === 'zh-CN' ? ['跟随系统', '浅色', '深色'] : ['System', 'Light', 'Dark'];
   let index = 0;
   try {
-    index = Math.max(0, modes.indexOf(localStorage.getItem('v2dl-theme')));
+    index = Math.max(0, modes.indexOf(localStorage.getItem('v2dl-theme') ?? 'system'));
   } catch {
     // Storage may be disabled. Keep the preference for this page only.
   }
@@ -13,13 +13,13 @@
 
   document.addEventListener('DOMContentLoaded', () => {
     const button = document.querySelector('nav button');
-    if (!button) return;
+    if (!(button instanceof HTMLButtonElement)) return;
     const name = button.getAttribute('aria-label');
-    function update() {
+    const update = () => {
       root.dataset.theme = modes[index];
       button.title = name + ' · ' + labels[index];
       button.setAttribute('aria-label', button.title);
-    }
+    };
     update();
     button.hidden = false;
     button.addEventListener('click', () => {
