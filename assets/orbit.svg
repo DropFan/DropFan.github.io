@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" fill="none" stroke="#397456">
+  <defs>
+    <pattern id="lines" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(-28)">
+      <path d="M0 0H4" stroke-width="1.6"/>
+    </pattern>
+    <path id="star" d="M0-9Q0 0 7 0Q0 0 0 9Q0 0-7 0Q0 0 0-9Z" stroke-width="1.6"/>
+  </defs>
+  <g transform="translate(150 150) rotate(-28)">
+    <circle r="122" stroke-dasharray="1 5" opacity=".65"/>
+    <circle r="94" opacity=".27"/>
+    <ellipse rx="147" ry="35" stroke-dasharray="2 4" opacity=".65"/>
+    <circle r="61" fill="url(#lines)"/>
+    <path d="M-57-22A61 61 0 1 0 53-30Q20 59-57-22" fill="#397456" opacity=".38"/>
+    <path d="M60-18C168-9 134 21 0 21S-168-9-60-18" stroke-width="1.6"/>
+    <circle cx="-94" r="5" fill="#57946d"/>
+    <circle cx="92" cy="-61" r="10" fill="url(#lines)"/>
+    <circle cx="35" cy="87" r="3"/>
+  </g>
+  <use href="#star" x="80" y="66"/><use href="#star" x="241" y="199"/>
+  <use href="#star" transform="translate(105 239) scale(.65)"/>
+  <use href="#star" transform="translate(150 45) scale(.5)"/>
+</svg>
