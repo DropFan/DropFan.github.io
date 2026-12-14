@@ -115,6 +115,56 @@ h1 { margin: 1.25rem 0; font-size: clamp(2.125rem, 6vw, 3rem); }
 .signature:lang(zh) { font-style: normal; }
 .links { gap: 1.25rem; }
 .hero .links { margin-top: 1rem; }
+
+.film-player { position: relative; }
+.film-player video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background: #151916;
+  border-radius: .75rem;
+}
+.film-player button {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  border-radius: .75rem;
+}
+.film-player button::before, .film-player button::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  margin: auto;
+}
+.film-player button::before {
+  width: clamp(3rem, 9vw, 4rem);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #fafbf9;
+  opacity: .9;
+}
+.film-player button:hover::before { opacity: 1; }
+.film-player button::after {
+  width: 0;
+  height: 0;
+  border: .625rem solid transparent;
+  border-left: 1rem solid #151916;
+  left: .875rem;
+}
+.film-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .25rem 1rem;
+  margin: 1.25rem 0 .375rem;
+}
+.film-meta h2 { margin: 0; text-wrap: balance; }
+
 #writing img { max-width: 100%; height: auto; }
 #explorations ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: .5rem 2rem; }
 ol { list-style: decimal-leading-zero; padding-left: 2.5rem; }

@@ -12,6 +12,37 @@
   root.dataset.theme = modes[index];
 
   document.addEventListener('DOMContentLoaded', () => {
+    const video = document.querySelector('#film video');
+    const play = document.querySelector('.film-player button');
+    if (video?.play && play) {
+      const error = document.querySelector('#film [role="alert"]');
+      const showControls = () => {
+        play.hidden = true;
+        video.controls = true;
+      };
+      const showError = () => {
+        showControls();
+        error.hidden = false;
+      };
+      video.addEventListener('error', showError);
+      video.addEventListener('playing', () => { error.hidden = true; });
+      play.addEventListener('click', () => {
+        showControls();
+        video.focus({ preventScroll: true });
+        video.play().catch(reason => {
+          if (reason.name !== 'AbortError') showError();
+        });
+      });
+      document.addEventListener('visibilitychange', () => {
+        if (document.hidden) video.pause();
+      });
+      if (video.error) showError();
+      else {
+        video.controls = false;
+        play.hidden = false;
+      }
+    }
+
     const button = document.querySelector('nav button');
     if (!(button instanceof HTMLButtonElement)) return;
     const name = button.getAttribute('aria-label');

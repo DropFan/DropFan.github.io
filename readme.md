@@ -11,6 +11,7 @@ Explore. Discover. Create. Experience.
 ## 更新内容
 
 - 分别编辑 `index.html` 和 `zh/index.html`。更新作品时核对两页的名称、描述、链接和顺序。
+- 个人短片入口为 [英文版](https://v2dl.net/#film) 和 [中文版](https://v2dl.net/zh/#film)。两页共用 `assets/media/hacking4fun/` 下的 MP4（H.264/AAC，Fast Start）和 WebP 封面。替换成片时同步核对两页文字稿、时长和封面，仅提交网页播放版与封面，母版和制作素材不提交。
 - 视觉变量和布局在 `assets/css/main.css`。主题偏好由 `assets/js/main.js` 在加载样式前读取，避免刷新时短暂显示错误主题。
 - 新增公开路径时同步核对 canonical、语言链接、sitemap 与发布清单。公众号通过微信搜索 Hacking4fun 访问。
 
