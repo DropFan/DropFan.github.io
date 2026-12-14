@@ -9,8 +9,21 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon-96x96.png" type="image/png" sizes="96x96">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <script src="/assets/js/main.js"></script>
+  <script>
+    (() => {
+      const root = document.documentElement;
+      let theme = 'system';
+      try {
+        const saved = localStorage.getItem('v2dl-theme');
+        if (['system', 'light', 'dark'].includes(saved)) theme = saved;
+      } catch {
+        // Storage may be unavailable.
+      }
+      root.dataset.theme = theme;
+    })();
+  </script>
   <link rel="stylesheet" href="/assets/css/main.css">
+  <script defer src="/assets/js/main.js"></script>
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],

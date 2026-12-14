@@ -1,15 +1,8 @@
-// Apply the saved preference before the stylesheet paints.
 (() => {
   const root = document.documentElement;
   const modes = ['system', 'light', 'dark'];
   const labels = root.lang === 'zh-CN' ? ['跟随系统', '浅色', '深色'] : ['System', 'Light', 'Dark'];
-  let index = 0;
-  try {
-    index = Math.max(0, modes.indexOf(localStorage.getItem('v2dl-theme') ?? 'system'));
-  } catch {
-    // Storage may be disabled. Keep the preference for this page only.
-  }
-  root.dataset.theme = modes[index];
+  let index = Math.max(0, modes.indexOf(root.dataset.theme));
 
   document.addEventListener('DOMContentLoaded', () => {
     const video = document.querySelector('#film video');
