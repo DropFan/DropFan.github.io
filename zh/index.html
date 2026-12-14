@@ -4,7 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>V2DL — Tiger 的个人数字空间</title>
-  <meta name="description" content="这里是 Tiger 的个人数字空间。了解我的经历、兴趣与作品，从代码分析工具 Codelens 到人格探索平台 Persona。">
+  <meta name="description" content="Tiger（DropFan）的个人数字空间。极客、软件工程师、独立创造者与探索者，分享关于人工智能、软件工程、科技与人生的思考、实验和作品。Hacking4fun.">
+  <meta name="author" content="Tiger">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://v2dl.net/zh/">
   <link rel="alternate" hreflang="en" href="https://v2dl.net/">
   <link rel="alternate" hreflang="zh-CN" href="https://v2dl.net/zh/">
@@ -12,27 +14,63 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="V2DL">
   <meta property="og:title" content="V2DL — Tiger 的个人数字空间">
-  <meta property="og:description" content="这里是 Tiger 的个人数字空间。了解我的经历、兴趣与作品，从代码分析工具 Codelens 到人格探索平台 Persona。">
+  <meta property="og:description" content="Tiger（DropFan）的个人数字空间。极客、软件工程师、独立创造者与探索者，分享关于人工智能、软件工程、科技与人生的思考、实验和作品。Hacking4fun.">
   <meta property="og:url" content="https://v2dl.net/zh/">
   <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
   <meta property="og:image" content="https://v2dl.net/assets/og.png">
+  <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="V2DL · Tiger 的个人数字空间">
+  <meta property="og:image:alt" content="V2DL 个人空间封面，Tiger 用英文向世界问好，右侧是行星轨道插图">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://v2dl.net/assets/og.png">
-  <meta name="twitter:image:alt" content="V2DL · Tiger 的个人数字空间">
+  <meta name="twitter:image:alt" content="V2DL 个人空间封面，Tiger 用英文向世界问好，右侧是行星轨道插图">
   <meta name="twitter:title" content="V2DL — Tiger 的个人数字空间">
-  <meta name="twitter:description" content="这里是 Tiger 的个人数字空间。了解我的经历、兴趣与作品，从代码分析工具 Codelens 到人格探索平台 Persona。">
+  <meta name="twitter:description" content="Tiger（DropFan）的个人数字空间。极客、软件工程师、独立创造者与探索者，分享关于人工智能、软件工程、科技与人生的思考、实验和作品。Hacking4fun.">
   <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "V2DL",
-      "url": "https://v2dl.net/",
-      "inLanguage": ["en", "zh-CN"],
-      "author": {"@type": "Person", "name": "Tiger", "sameAs": "https://github.com/DropFan"}
-    }
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://v2dl.net/#person",
+        "name": "Tiger",
+        "alternateName": "DropFan",
+        "url": "https://v2dl.net/",
+        "description": "Geek, software engineer, indie maker and explorer.",
+        "jobTitle": "Software Engineer",
+        "sameAs": ["https://github.com/DropFan"],
+        "knowsAbout": [
+          "Software Engineering",
+          "Software Architecture",
+          "Artificial Intelligence",
+          "AI Agents",
+          "Open Source",
+          "Independent Development"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://v2dl.net/#website",
+        "url": "https://v2dl.net/",
+        "name": "V2DL",
+        "alternateName": "V2DL Personal Digital Space",
+        "description": "Explore. Discover. Create. Experience.",
+        "inLanguage": ["en", "zh-CN"],
+        "publisher": {"@id": "https://v2dl.net/#person"}
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://v2dl.net/zh/#profile",
+        "url": "https://v2dl.net/zh/",
+        "name": "V2DL — Tiger 的个人数字空间",
+        "inLanguage": "zh-CN",
+        "isPartOf": {"@id": "https://v2dl.net/#website"},
+        "mainEntity": {"@id": "https://v2dl.net/#person"}
+      }
+    ]
+  }
   </script>
   <link rel="icon" href="/favicon.svg">
   <script src="/assets/js/main.js"></script>
@@ -58,7 +96,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <nav aria-label="主导航">
       <a href="/zh/" aria-current="page">首页</a>
       <a href="#works">作品</a>
-      <a class="language" href="/" lang="en">EN</a>
+      <a class="language" href="/" lang="en" hreflang="en">EN</a>
       <button hidden type="button" aria-label="主题">
         <svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7">
           <g id="system"><circle cx="12" cy="12" r="9"/><path fill="currentColor" d="M12 3a9 9 0 0 0 0 18Z"/></g>
@@ -75,7 +113,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <p class="roles">极客、工程师、创造者、探索者。</p>
       <p class="intro">一个成长于世纪之交的古典互联网土著。</p>
       <p class="signature" lang="en">Hacking 4 fun.</p>
-      <div class="links"><a href="https://github.com/DropFan">GitHub</a> <a href="mailto:hacking4fun@foxmail.com">邮件</a> <a href="https://github.com/DropFan/DropFan.github.io/discussions">留言簿</a></div>
+      <div class="links"><a href="https://github.com/DropFan" rel="me">GitHub</a> <a href="mailto:hacking4fun@foxmail.com">邮件</a> <a href="https://github.com/DropFan/DropFan.github.io/discussions">留言簿</a></div>
     </section>
     <section id="film" aria-labelledby="film-title">
       <div class="film-player">
@@ -104,6 +142,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </section>
     <section id="about">
       <h2>关于我</h2>
+      <p>我在 GitHub 上用的名字是 DropFan，也以 Hacking4fun 分享自己的思考与创作。</p>
       <p>从小喜欢电脑、游戏和各种新奇的事物，后来开始折腾网络安全和 Web 开发，并由此走上软件工程师的道路。</p>
       <p>二十余年技术探索，十余年软件工程实践。从 Web 开发到大型互联网系统与软件架构，从独立开发到人工智能，一直在学习、探索和创造。</p>
       <p>目前从事 AI Native 产品及 Agent 系统相关研发，关注智能、软件以及技术所带来的各种可能性。</p>
@@ -190,7 +229,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </main>
   <footer id="contact">
     <span>© Tiger</span>
-    <div class="links"><a href="https://github.com/DropFan">GitHub</a> <a href="mailto:hacking4fun@foxmail.com">邮件</a> <a href="https://github.com/DropFan/DropFan.github.io/discussions">留言簿</a></div>
+    <div class="links"><a href="https://github.com/DropFan" rel="me">GitHub</a> <a href="mailto:hacking4fun@foxmail.com">邮件</a> <a href="https://github.com/DropFan/DropFan.github.io/discussions">留言簿</a></div>
   </footer>
 </body>
 </html>

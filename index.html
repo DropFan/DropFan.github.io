@@ -4,7 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>V2DL — Tiger's Personal Digital Space</title>
-  <meta name="description" content="Meet Tiger, a geek, engineer, maker and explorer. Discover the interests and projects behind V2DL, from code analysis to a little game of Snake.">
+  <meta name="description" content="The personal digital space of Tiger (DropFan), a software engineer, indie maker and explorer. Exploring AI, technology and life through code, ideas and creations.">
+  <meta name="author" content="Tiger">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://v2dl.net/">
   <link rel="alternate" hreflang="en" href="https://v2dl.net/">
   <link rel="alternate" hreflang="zh-CN" href="https://v2dl.net/zh/">
@@ -12,27 +14,63 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="V2DL">
   <meta property="og:title" content="V2DL — Tiger's Personal Digital Space">
-  <meta property="og:description" content="Meet Tiger, a geek, engineer, maker and explorer. Discover the interests and projects behind V2DL, from code analysis to a little game of Snake.">
+  <meta property="og:description" content="The personal digital space of Tiger (DropFan), a software engineer, indie maker and explorer. Exploring AI, technology and life through code, ideas and creations.">
   <meta property="og:url" content="https://v2dl.net/">
   <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
   <meta property="og:image" content="https://v2dl.net/assets/og.png">
+  <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="V2DL · Tiger's Personal Digital Space">
+  <meta property="og:image:alt" content="V2DL — Tiger's Personal Digital Space">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://v2dl.net/assets/og.png">
-  <meta name="twitter:image:alt" content="V2DL · Tiger's Personal Digital Space">
+  <meta name="twitter:image:alt" content="V2DL — Tiger's Personal Digital Space">
   <meta name="twitter:title" content="V2DL — Tiger's Personal Digital Space">
-  <meta name="twitter:description" content="Meet Tiger, a geek, engineer, maker and explorer. Discover the interests and projects behind V2DL, from code analysis to a little game of Snake.">
+  <meta name="twitter:description" content="The personal digital space of Tiger (DropFan), a software engineer, indie maker and explorer. Exploring AI, technology and life through code, ideas and creations.">
   <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "V2DL",
-      "url": "https://v2dl.net/",
-      "inLanguage": ["en", "zh-CN"],
-      "author": {"@type": "Person", "name": "Tiger", "sameAs": "https://github.com/DropFan"}
-    }
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://v2dl.net/#person",
+        "name": "Tiger",
+        "alternateName": "DropFan",
+        "url": "https://v2dl.net/",
+        "description": "Geek, software engineer, indie maker and explorer.",
+        "jobTitle": "Software Engineer",
+        "sameAs": ["https://github.com/DropFan"],
+        "knowsAbout": [
+          "Software Engineering",
+          "Software Architecture",
+          "Artificial Intelligence",
+          "AI Agents",
+          "Open Source",
+          "Independent Development"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://v2dl.net/#website",
+        "url": "https://v2dl.net/",
+        "name": "V2DL",
+        "alternateName": "V2DL Personal Digital Space",
+        "description": "Explore. Discover. Create. Experience.",
+        "inLanguage": ["en", "zh-CN"],
+        "publisher": {"@id": "https://v2dl.net/#person"}
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://v2dl.net/#profile",
+        "url": "https://v2dl.net/",
+        "name": "V2DL — Tiger's Personal Digital Space",
+        "inLanguage": "en",
+        "isPartOf": {"@id": "https://v2dl.net/#website"},
+        "mainEntity": {"@id": "https://v2dl.net/#person"}
+      }
+    ]
+  }
   </script>
   <link rel="icon" href="/favicon.svg">
   <script src="/assets/js/main.js"></script>
@@ -58,7 +96,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <nav aria-label="Main">
       <a href="/" aria-current="page">Home</a>
       <a href="#works">Works</a>
-      <a class="language" href="/zh/" lang="zh-CN">中文</a>
+      <a class="language" href="/zh/" lang="zh-CN" hreflang="zh-CN">中文</a>
       <button hidden type="button" aria-label="Theme">
         <svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7">
           <g id="system"><circle cx="12" cy="12" r="9"/><path fill="currentColor" d="M12 3a9 9 0 0 0 0 18Z"/></g>
@@ -75,7 +113,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <p class="roles">Geek · Engineer · Maker · Explorer</p>
       <p class="intro">A native of the early Internet, driven by curiosity and a love of building things.</p>
       <p class="signature" lang="en">Hacking 4 fun.</p>
-      <div class="links"><a href="https://github.com/DropFan">GitHub</a> <a href="mailto:hacking4fun@foxmail.com">Email</a> <a href="https://github.com/DropFan/DropFan.github.io/discussions">Guestbook</a></div>
+      <div class="links"><a href="https://github.com/DropFan" rel="me">GitHub</a> <a href="mailto:hacking4fun@foxmail.com">Email</a> <a href="https://github.com/DropFan/DropFan.github.io/discussions">Guestbook</a></div>
     </section>
     <section id="film" aria-labelledby="film-title">
       <div class="film-player">
@@ -104,6 +142,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </section>
     <section id="about">
       <h2>About</h2>
+      <p>On GitHub I go by DropFan. I share my writing and creations under Hacking4fun.</p>
       <p>I grew up with computers, games, BBS, network security, and the early web. What began as a childhood fascination gradually became a lifelong pursuit.</p>
       <p>Over two decades of tinkering with technology and more than a decade of professional software engineering have taken me from web development to large-scale internet systems, software architecture, indie hacking, and artificial intelligence.</p>
       <p>These days, I'm building AI-native products and exploring intelligent systems, while remaining curious about the world beyond technology.</p>
@@ -189,7 +228,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </main>
   <footer id="contact">
     <span>© Tiger</span>
-    <div class="links"><a href="https://github.com/DropFan">GitHub</a> <a href="mailto:hacking4fun@foxmail.com">Email</a> <a href="https://github.com/DropFan/DropFan.github.io/discussions">Guestbook</a></div>
+    <div class="links"><a href="https://github.com/DropFan" rel="me">GitHub</a> <a href="mailto:hacking4fun@foxmail.com">Email</a> <a href="https://github.com/DropFan/DropFan.github.io/discussions">Guestbook</a></div>
   </footer>
 </body>
 </html>
