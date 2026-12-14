@@ -37,7 +37,7 @@ jobs:
       - name: Stage public files
         run: |
           mkdir _site
-          cp -R index.html zh assets favicon.svg 404.html robots.txt sitemap.xml CNAME \
+          cp -R index.html zh assets favicon.svg favicon.ico favicon-96x96.png apple-touch-icon.png 404.html robots.txt sitemap.xml CNAME \
             Git_By_Tiger.pdf ads.txt tencent1027373559246592409.txt _site/
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
